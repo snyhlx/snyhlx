@@ -78,7 +78,7 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
 # ---- lineage diagram -------------------------------------------------------
 # rows: (row label, group); nodes: (name, row index, first arXiv release as a decimal year)
 ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
-        ("interactive game eval", "agt"), ("multi-agent RL", "agt"), ("multimodal eval", "agt")]
+        ("interactive game eval", "agt"), ("multi-agent RL", "agt"), ("interactive multimodal eval", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.46), ("JetSpec++", 0, 2026.79),
     ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.96),
@@ -92,7 +92,7 @@ EDGES = [("OSD", "JetSpec"), ("JetSpec", "JetSpec++"), ("CLLMs", "Jacobi Forcing
 
 def lineage(theme):
     t = THEMES[theme]
-    W, LEFT, T0, PXY = 920, 172, 2023.6, 197.0
+    W, LEFT, T0, PXY = 950, 202, 2023.6, 197.0
     ROWH, TOP, PH = 40, 30, 22
     H = TOP + ROWH * len(ROWS) + 34
     x_of = lambda yr: LEFT + (yr - T0) * PXY
