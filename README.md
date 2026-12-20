@@ -4,18 +4,28 @@
 
 <p>I work on the <strong>modeling</strong> and <strong>efficiency</strong> of foundation models, and on <strong>interactive AI agents</strong>.</p>
 
-<p><samp><b><small>· Efficient Generation&nbsp;&nbsp;</small>&nbsp;&nbsp; <a href="https://github.com/hao-ai-lab/JetSpec">JetSpec</a>&nbsp;<img src="assets/icons/jetspec.png" height="18" align="middle" alt="JetSpec logo">&nbsp;&nbsp; <a href="https://github.com/hao-ai-lab/JetSpec">JetSpec++</a>&nbsp;<img src="assets/icons/jetspec-plus-plus.png" height="18" align="middle" alt="JetSpec++ logo">&nbsp;&nbsp; <a href="https://github.com/hao-ai-lab/JacobiForcing">Jacobi&nbsp;Forcing</a>&nbsp;<img src="assets/icons/jacobi-forcing.png" height="18" align="middle" alt="Jacobi Forcing logo">&nbsp;&nbsp; <a href="https://github.com/hao-ai-lab/Consistency_LLM">CLLMs</a>&nbsp;<img src="assets/icons/cllms.png" height="18" align="middle" alt="CLLMs logo">&nbsp;&nbsp; <a href="https://github.com/LiuXiaoxuanPKU/OSD">OSD</a></b></samp></p>
+<p><samp><b>Efficient Generation</b></samp></p>
 
-<p><samp><b><small>· Agents &amp; Evaluation&nbsp;&nbsp;&nbsp;</small>&nbsp;&nbsp; <a href="https://arxiv.org/abs/2610.33894">WMEval</a>&nbsp;&nbsp; <a href="https://github.com/hao-ai-lab/VideoScience">VideoScience-Bench</a>&nbsp;<img src="assets/icons/videoscience-bench.png" height="18" align="middle" alt="VideoScience-Bench logo">&nbsp;&nbsp; <a href="https://github.com/pettingllms-ai/PettingLLMs">Stronger-MAS</a>&nbsp;&nbsp; <a href="https://github.com/lmgame-org/GamingAgent">LMGame-Bench</a>&nbsp;<img src="assets/icons/lmgame-bench.png" height="18" align="middle" alt="LMGame-Bench logo">&nbsp;&nbsp; <a href="https://arxiv.org/abs/2412.06394">GameArena</a></b></samp></p>
+<p>
+<a href="https://github.com/hao-ai-lab/JetSpec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jetspec-dark.svg"><img src="assets/cards/jetspec-light.svg" width="19%" alt="JetSpec project card"></picture></a>
+<a href="https://github.com/hao-ai-lab/JetSpec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jetspec-plus-plus-dark.svg"><img src="assets/cards/jetspec-plus-plus-light.svg" width="19%" alt="JetSpec++ project card"></picture></a>
+<a href="https://github.com/hao-ai-lab/JacobiForcing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jacobi-forcing-dark.svg"><img src="assets/cards/jacobi-forcing-light.svg" width="19%" alt="Jacobi Forcing project card"></picture></a>
+<a href="https://github.com/hao-ai-lab/Consistency_LLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cllms-dark.svg"><img src="assets/cards/cllms-light.svg" width="19%" alt="CLLMs project card"></picture></a>
+<a href="https://github.com/LiuXiaoxuanPKU/OSD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/osd-dark.svg"><img src="assets/cards/osd-light.svg" width="19%" alt="OSD project card"></picture></a>
+</p>
 
-<p><samp><b><small>· Hardware-Aware Systems</small>&nbsp;&nbsp; <a href="https://arxiv.org/abs/2510.05245">Stratum</a>&nbsp;&nbsp; <a href="https://github.com/snyhlx/TrimLLM">TrimLLM</a>&nbsp;&nbsp; <a href="https://arxiv.org/abs/2310.17752">PockEngine</a></b></samp></p>
+<p><samp><b>Agents &amp; Evaluation</b></samp></p>
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top"><a href="https://github.com/hao-ai-lab/JetSpec"><img src="assets/previews/jetspec.png" width="100%" alt="JetSpec overview figure"></a><br><samp><b><a href="https://github.com/hao-ai-lab/JetSpec">JetSpec</a></b><br><small>Causal parallel tree drafting for speculative decoding, up to 9.64x speedup</small></samp></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/hao-ai-lab/JacobiForcing"><img src="assets/previews/jacobi-forcing.png" width="100%" alt="Jacobi Forcing overview figure"></a><br><samp><b><a href="https://github.com/hao-ai-lab/JacobiForcing">Jacobi Forcing</a></b><br><small>Causal parallel decoding with up to 4.5x speedup on coding and math</small></samp></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/lmgame-org/GamingAgent"><img src="assets/previews/lmgame-bench.png" width="100%" alt="LMGame-Bench overview figure"></a><br><samp><b><a href="https://github.com/lmgame-org/GamingAgent">LMGame-Bench</a></b><br><small>How good are LLMs at playing games?</small></samp></td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/hao-ai-lab/WMEval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/wmeval-dark.svg"><img src="assets/cards/wmeval-light.svg" width="19%" alt="WMEval project card"></picture></a>
+<a href="https://github.com/hao-ai-lab/VideoScience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/videoscience-bench-dark.svg"><img src="assets/cards/videoscience-bench-light.svg" width="19%" alt="VideoScience-Bench project card"></picture></a>
+<a href="https://github.com/pettingllms-ai/PettingLLMs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stronger-mas-dark.svg"><img src="assets/cards/stronger-mas-light.svg" width="19%" alt="Stronger-MAS project card"></picture></a>
+<a href="https://github.com/lmgame-org/GamingAgent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lmgame-bench-dark.svg"><img src="assets/cards/lmgame-bench-light.svg" width="19%" alt="LMGame-Bench project card"></picture></a>
+<a href="https://arxiv.org/abs/2412.06394"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/game-arena-dark.svg"><img src="assets/cards/game-arena-light.svg" width="19%" alt="GameArena project card"></picture></a>
+</p>
+
+<p><samp><b>Research Lineage</b></samp></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lineage-dark.svg"><img src="assets/lineage-light.svg" width="100%" alt="Research lineage: OSD, CLLMs and Jacobi Forcing lead to JetSpec and JetSpec++; GameArena leads to LMGame-Bench and Stronger-MAS; VideoScience-Bench leads to WMEval. Projects are placed by first release date, 2023 to 2026."></picture></p>
 
 <p><b><samp><a href="https://snyhlx.github.io">Homepage ↗</a> &nbsp; / &nbsp; <a href="https://scholar.google.com/citations?user=KufYmg8AAAAJ">Scholar ↗</a> &nbsp; / &nbsp; <a href="https://twitter.com/Lanxiang_Hu/">Twitter ↗</a> &nbsp; / &nbsp; <a href="mailto:hlxde2@gmail.com">Email ↗</a></samp></b></p>
