@@ -23,10 +23,11 @@
 <path d="M284.7 41.0 L762.4 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
 <path d="M839.1 41.0 L850.1 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
 <path d="M373.8 81.0 L663.9 81.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
-<path d="M776.9 68 L776.9 55" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
+<path d="M790.3 81.0 L793.3 81.0 Q801.3 81.0 801.3 73.0 L801.3 55" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
 <path d="M553.9 131.0 L564.9 131.0" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
 <path d="M654.3 144 L654.3 157" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
 <path d="M810.8 211.0 L827.4 211.0" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
+<path d="M677.1 131.0 L854.7 131.0 Q862.7 131.0 862.7 139.0 L862.7 197" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
 <rect x="239.4" y="30" width="43.3" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
 <text x="261.1" y="45.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">OSD</text>
 <rect x="314.3" y="70" width="57.5" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
