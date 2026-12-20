@@ -78,7 +78,7 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
 # ---- lineage diagram -------------------------------------------------------
 # rows: (row label, group); nodes: (name, row index, first arXiv release as a decimal year)
 ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
-        ("multi-agent RL", "agt"), ("interactive multimodal eval", "agt"), ("interactive agent eval", "agt")]
+        ("multi-agent RL", "agt"), ("interactive omni-agent & eval", "agt"), ("interactive agent & eval", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.12), ("JetSpec++", 0, 2026.62),
     ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.5),

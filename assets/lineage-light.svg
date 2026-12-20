@@ -16,8 +16,8 @@
 <text x="184" y="44.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">speculative decoding</text>
 <text x="184" y="84.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">parallel decoding</text>
 <text x="184" y="134.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">multi-agent RL</text>
-<text x="184" y="174.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">interactive multimodal eval</text>
-<text x="184" y="214.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">interactive agent eval</text>
+<text x="184" y="174.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">interactive omni-agent &amp; eval</text>
+<text x="184" y="214.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">interactive agent &amp; eval</text>
 <line x1="14" y1="31" x2="14" y2="91" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
 <line x1="14" y1="121" x2="14" y2="221" stroke="#8250df" stroke-width="3" stroke-linecap="round"/>
 <path d="M284.7 41.0 L695.4 41.0" fill="none" stroke="#0969da" stroke-width="1.4" marker-end="url(#a-eff)"/>
