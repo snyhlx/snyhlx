@@ -81,8 +81,8 @@ ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
         ("interactive agent eval", "agt"), ("interactive multimodal eval", "agt"), ("multi-agent RL", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.12), ("JetSpec++", 0, 2026.62),
-    ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.79),
-    ("GameArena", 2, 2024.58), ("LMGame-Bench", 2, 2025.38),
+    ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2026.06),
+    ("GameArena", 2, 2024.58), ("LMGame-Bench", 2, 2025.14),
     ("Stronger-MAS", 4, 2025.79),
     ("VideoScience-Bench", 3, 2025.92), ("WMEval", 3, 2026.79),
 ]
@@ -140,8 +140,15 @@ def lineage(theme):
                      else f"M{x:.1f} {ay+PH+2} L{x:.1f} {by-3}")
             else:           # no overlap: run along the source row, then turn into the target
                 tx, y1, r = bx + bw / 2, ay + PH / 2, 8
-                turn, end = (y1 + r, by - 3) if by > ay else (y1 - r, by + PH + 3)
-                d = f"M{ax+aw+2:.1f} {y1} L{tx-r:.1f} {y1} Q{tx:.1f} {y1} {tx:.1f} {turn} L{tx:.1f} {end}"
+                blocked = any(px - 4 <= tx <= px + pw + 4 for px, py, pw, _ in pos.values()
+                              if min(ay, by) < py < max(ay, by))
+                if blocked and bx > ax + aw:   # a pill sits under the turn: drop from the source, then enter the target's side
+                    sx, y2 = ax + aw - 16, by + PH / 2
+                    start, turn = (ay + PH + 2, y2 - r) if by > ay else (ay - 2, y2 + r)
+                    d = f"M{sx:.1f} {start} L{sx:.1f} {turn} Q{sx:.1f} {y2} {sx+r:.1f} {y2} L{bx-3:.1f} {y2}"
+                else:
+                    turn, end = (y1 + r, by - 3) if by > ay else (y1 - r, by + PH + 3)
+                    d = f"M{ax+aw+2:.1f} {y1} L{tx-r:.1f} {y1} Q{tx:.1f} {y1} {tx:.1f} {turn} L{tx:.1f} {end}"
         o.append(f'<path d="{d}" fill="none" stroke="{acc}" stroke-width="1.4" marker-end="url(#a-{g})"/>')
     for name, (x, y, w, g) in pos.items():
         o.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{PH}" rx="11" fill="{t["tint"][g]}" stroke="{t["accent"][g]}" stroke-width="1"/>')
