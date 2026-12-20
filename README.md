@@ -1,4 +1,4 @@
-<h1><samp>Hi there! I&#x27;m Lanxiang Hu.</samp></h1>
+<p><samp>Hi there! I&#x27;m Lanxiang Hu.</samp></p>
 
 <p><b><samp><a href="https://haoailab.com/#gh-light-mode-only"><img src="assets/logos/haoailab-light.png" height="18" align="absmiddle" alt="Hao AI Lab logo"></a><a href="https://haoailab.com/#gh-dark-mode-only"><img src="assets/logos/haoailab-dark.png" height="18" align="absmiddle" alt="Hao AI Lab logo"></a>&nbsp;<a href="https://haoailab.com/">PhD @ UCSD (Hao AI Lab)</a> &nbsp; / &nbsp; <a href="https://research.nvidia.com/labs/cosmos-lab/"><img src="assets/logos/nvidia.svg" height="18" align="absmiddle" alt="NVIDIA logo"></a>&nbsp;<a href="https://research.nvidia.com/labs/cosmos-lab/">Research Intern @ NVIDIA (Cosmos Lab)</a></samp></b></p>
 

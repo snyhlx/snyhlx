@@ -31,12 +31,12 @@ PROJECTS = [
     ("jetspec-plus-plus", "JetSpec++", "eff", "ICLR'27", "1,361", ["tokens/s for a single", "request on GB200"], None, "jetspec-plus-plus.png"),
     ("jacobi-forcing", "Jacobi Forcing", "eff", "ICML'26", "4×", ["wall-clock speedup", "on coding and math"], "119", "jacobi-forcing.png"),
     ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["faster generation", "(2.4× to 3.4×)"], "417", "cllms.png"),
-    ("osd", "OSD", "eff", "ICML'24", "2.17×", ["latency reduction", "(1.42× to 2.17×)"], None, "OS"),
-    ("wmeval", "WMEval", "agt", "arXiv'26", ["Grounded in", "simulation"], ["interactive world models", "scored against Unity"], None, "WM"),
+    ("osd", "OSD", "eff", "ICML'24", "2.17×", ["latency reduction", "(1.42× to 2.17×)"], None, "OSD"),
+    ("wmeval", "WMEval", "agt", "arXiv'26", ["Grounded in", "simulation"], ["interactive world models", "scored against Unity"], None, "lmgame-bench.png"),
     ("videoscience-bench", "VideoScience-Bench", "agt", "ECCV'26", ["Video models", "as reasoners"], ["scientific understanding", "in physics and chemistry"], None, "videoscience-bench.png"),
-    ("stronger-mas", "Stronger-MAS", "agt", "ICLR'26", ["Multi-agent RL"], ["on-policy training for", "collaborative LLMs"], "230", "SM"),
+    ("stronger-mas", "Stronger-MAS", "agt", "ICLR'26", ["Multi-agent RL"], ["on-policy training for", "collaborative LLMs"], "230", "stronger-mas.png"),
     ("lmgame-bench", "LMGame-Bench", "agt", "ICLR'26", ["Games as evals"], ["LLM agents tested on", "classic video games"], "1.0k", "lmgame-bench.png"),
-    ("game-arena", "GameArena", "agt", "ICLR'25", ["Live games", "with humans"], ["fine-grained reasoning", "measured in the wild"], None, "GA"),
+    ("game-arena", "GameArena", "agt", "ICLR'25", ["Live games", "with humans"], ["fine-grained reasoning", "measured in the wild"], None, "lmgame-bench.png"),
 ]
 
 STAR = "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"
@@ -54,7 +54,7 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
         o.append(f'<image x="12" y="11" width="30" height="30" xlink:href="data:image/png;base64,{b64}"/>')
     else:
         o.append(f'<rect x="12" y="11" width="30" height="30" rx="7" fill="{tint}"/>')
-        o.append(f'<text x="27" y="30" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="700" fill="{acc}">{icon}</text>')
+        o.append(f'<text x="27" y="30" text-anchor="middle" font-family="{FONT}" font-size="{11 if len(icon) < 3 else 9.5}" font-weight="700" fill="{acc}">{icon}</text>')
     vw = len(venue) * 5.4 + 12
     o.append(f'<rect x="{W-12-vw:.1f}" y="16" width="{vw:.1f}" height="18" rx="9" fill="{tint}"/>')
     o.append(f'<text x="{W-12-vw/2:.1f}" y="28.5" text-anchor="middle" font-family="{FONT}" font-size="9.5" font-weight="600" fill="{acc}">{escape(venue)}</text>')
