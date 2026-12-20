@@ -29,7 +29,7 @@ THEMES = {
 PROJECTS = [
     ("jetspec-plus-plus", "JetSpec++", "eff", "ICLR'27", "1,361", ["tokens/s for a single", "request on GB200"], "278", "jetspec-plus-plus.png"),
     ("jetspec", "JetSpec", "eff", "ICLR'27", "10.76", ["tokens accepted per", "step on MATH-500"], "278", "jetspec.png"),
-    ("jacobi-forcing", "Jacobi Forcing", "eff", "ICML'26", "4×", ["wall-clock speedup", "on coding and math"], "119", "jacobi-forcing.png"),
+    ("jacobi-forcing", "Jacobi Forcing", "eff", "ICML'26", "4.5×", ["wall-clock speedup", "on coding and math"], "119", "jacobi-forcing.png"),
     ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["LLM consistency distillation"], "417", "cllms.png"),
     ("osd", "OSD", "eff", "ICML'24", "2.17×", ["online learning for SD"], None, "OSD"),
     ("wmeval", "WMEval", "agt", "arXiv'26", ["Grounded in", "simulation"], ["interactive world models", "scored against Unity"], None, "lmgame-bench.png"),
@@ -81,7 +81,7 @@ ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
         ("interactive agent eval", "agt"), ("interactive multimodal eval", "agt"), ("multi-agent RL", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.12), ("JetSpec++", 0, 2026.62),
-    ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.5),
+    ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.79),
     ("GameArena", 2, 2024.58), ("LMGame-Bench", 2, 2025.38),
     ("Stronger-MAS", 4, 2025.79),
     ("VideoScience-Bench", 3, 2025.92), ("WMEval", 3, 2026.79),
