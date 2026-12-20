@@ -30,7 +30,7 @@ PROJECTS = [
     ("jetspec", "JetSpec", "eff", "ICLR'27", "10.76", ["tokens accepted per", "step on MATH-500"], "278", "jetspec.png"),
     ("jetspec-plus-plus", "JetSpec++", "eff", "ICLR'27", "1,361", ["tokens/s for a single", "request on GB200"], None, "jetspec-plus-plus.png"),
     ("jacobi-forcing", "Jacobi Forcing", "eff", "ICML'26", "4×", ["wall-clock speedup", "on coding and math"], "119", "jacobi-forcing.png"),
-    ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["LLM consistency distillation", "2.4–3.4× faster generation"], "417", "cllms.png"),
+    ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["LLM consistency distillation", "(2.4× to 3.4×)"], "417", "cllms.png"),
     ("osd", "OSD", "eff", "ICML'24", "2.17×", ["online learning for SD", "1.42–2.17× lower latency"], None, "OSD"),
     ("wmeval", "WMEval", "agt", "arXiv'26", ["Grounded in", "simulation"], ["interactive world models", "scored against Unity"], None, "lmgame-bench.png"),
     ("videoscience-bench", "VideoScience-Bench", "agt", "ECCV'26", ["Video models", "as reasoners"], ["scientific understanding", "in physics and chemistry"], None, "videoscience-bench.png"),
