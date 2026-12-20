@@ -81,8 +81,8 @@ ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
         ("interactive agent eval", "agt"), ("interactive multimodal eval", "agt"), ("multi-agent RL", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.12), ("JetSpec++", 0, 2026.62),
-    ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.96),
-    ("GameArena", 2, 2024.94), ("LMGame-Bench", 2, 2025.38),
+    ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.5),
+    ("GameArena", 2, 2024.58), ("LMGame-Bench", 2, 2025.38),
     ("Stronger-MAS", 4, 2025.79),
     ("VideoScience-Bench", 3, 2025.92), ("WMEval", 3, 2026.79),
 ]
