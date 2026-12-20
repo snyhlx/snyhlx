@@ -15,15 +15,15 @@
 <text x="184" y="256" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">first released</text>
 <text x="184" y="44.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">speculative decoding</text>
 <text x="184" y="84.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">parallel decoding</text>
-<text x="184" y="134.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">interactive game eval</text>
+<text x="184" y="134.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">interactive agent eval</text>
 <text x="184" y="174.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">interactive multimodal eval</text>
 <text x="184" y="214.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">multi-agent RL</text>
 <line x1="14" y1="31" x2="14" y2="91" stroke="#4493f8" stroke-width="3" stroke-linecap="round"/>
 <line x1="14" y1="121" x2="14" y2="221" stroke="#ab7df8" stroke-width="3" stroke-linecap="round"/>
-<path d="M284.7 41.0 L762.4 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
-<path d="M839.1 41.0 L850.1 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
+<path d="M284.7 41.0 L695.4 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
+<path d="M772.1 41.0 L793.9 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
 <path d="M373.8 81.0 L663.9 81.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
-<path d="M790.3 81.0 L793.3 81.0 Q801.3 81.0 801.3 73.0 L801.3 55" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
+<path d="M734.3 68 L734.3 55" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>
 <path d="M553.9 131.0 L564.9 131.0" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
 <path d="M645.4 144 L645.4 197" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
 <path d="M810.8 171.0 L827.4 171.0" fill="none" stroke="#ab7df8" stroke-width="1.4" marker-end="url(#a-agt)"/>
@@ -42,10 +42,10 @@
 <text x="733.9" y="175.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">VideoScience-Bench</text>
 <rect x="666.9" y="70" width="121.4" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
 <text x="727.6" y="85.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">Jacobi Forcing</text>
-<rect x="765.4" y="30" width="71.7" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
-<text x="801.3" y="45.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">JetSpec</text>
-<rect x="853.1" y="30" width="85.9" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
-<text x="896.1" y="45.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">JetSpec++</text>
+<rect x="698.4" y="30" width="71.7" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
+<text x="734.3" y="45.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">JetSpec</text>
+<rect x="796.9" y="30" width="85.9" height="22" rx="11" fill="#121d2f" stroke="#4493f8" stroke-width="1"/>
+<text x="839.9" y="45.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">JetSpec++</text>
 <rect x="830.4" y="160" width="64.6" height="22" rx="11" fill="#271052" stroke="#ab7df8" stroke-width="1"/>
 <text x="862.7" y="175.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">WMEval</text>
 </svg>
