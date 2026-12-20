@@ -78,13 +78,13 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
 # ---- lineage diagram -------------------------------------------------------
 # rows: (row label, group); nodes: (name, row index, first arXiv release as a decimal year)
 ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
-        ("interactive game eval", "agt"), ("multi-agent RL", "agt"), ("interactive multimodal eval", "agt")]
+        ("interactive game eval", "agt"), ("interactive multimodal eval", "agt"), ("multi-agent RL", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.46), ("JetSpec++", 0, 2026.79),
     ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.96),
     ("GameArena", 2, 2024.94), ("LMGame-Bench", 2, 2025.38),
-    ("Stronger-MAS", 3, 2025.79),
-    ("VideoScience-Bench", 4, 2025.92), ("WMEval", 4, 2026.79),
+    ("Stronger-MAS", 4, 2025.79),
+    ("VideoScience-Bench", 3, 2025.92), ("WMEval", 3, 2026.79),
 ]
 EDGES = [("OSD", "JetSpec"), ("JetSpec", "JetSpec++"), ("CLLMs", "Jacobi Forcing"), ("Jacobi Forcing", "JetSpec"),
          ("GameArena", "LMGame-Bench"), ("LMGame-Bench", "Stronger-MAS"), ("VideoScience-Bench", "WMEval"),
@@ -132,8 +132,10 @@ def lineage(theme):
             d = f"M{ax+aw+2:.1f} {ay+PH/2} L{bx-3:.1f} {by+PH/2}"
         else:
             lo, hi = max(ax, bx) + 12, min(ax + aw, bx + bw) - 12
-            if lo <= hi:    # pills overlap in x: short vertical arrow
-                x = (lo + hi) / 2
+            if lo <= hi:    # pills overlap in x: vertical arrow, kept clear of pills in rows it passes
+                between = [(px, px + pw) for px, py, pw, _ in pos.values() if min(ay, by) < py < max(ay, by)]
+                clear = lambda c: min([abs(c - e) if not (l <= c <= r) else -1 for l, r in between for e in (l, r)] or [1e9])
+                x = max(((lo + hi) / 2, lo, hi), key=clear)
                 d = (f"M{x:.1f} {ay-2} L{x:.1f} {by+PH+3}" if by < ay
                      else f"M{x:.1f} {ay+PH+2} L{x:.1f} {by-3}")
             else:           # no overlap: run along the source row, then turn into the target
