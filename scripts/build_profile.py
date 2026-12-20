@@ -30,7 +30,7 @@ PROJECTS = [
     ("jetspec", "JetSpec", "eff", "ICLR'27", "10.76", ["tokens accepted per", "step on MATH-500"], "278", "jetspec.png"),
     ("jetspec-plus-plus", "JetSpec++", "eff", "ICLR'27", "1,361", ["tokens/s for a single", "request on GB200"], None, "jetspec-plus-plus.png"),
     ("jacobi-forcing", "Jacobi Forcing", "eff", "ICML'26", "4×", ["wall-clock speedup", "on coding and math"], "119", "jacobi-forcing.png"),
-    ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["faster generation", "(2.4× to 3.4×)"], "417", "cllms.png"),
+    ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["LLM consistency distillation", "2.4–3.4× faster generation"], "417", "cllms.png"),
     ("osd", "OSD", "eff", "ICML'24", "2.17×", ["online learning for SD", "1.42–2.17× lower latency"], None, "OSD"),
     ("wmeval", "WMEval", "agt", "arXiv'26", ["Grounded in", "simulation"], ["interactive world models", "scored against Unity"], None, "lmgame-bench.png"),
     ("videoscience-bench", "VideoScience-Bench", "agt", "ECCV'26", ["Video models", "as reasoners"], ["scientific understanding", "in physics and chemistry"], None, "videoscience-bench.png"),
@@ -67,7 +67,7 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
             o.append(f'<text x="12" y="{83 + 17*i}" font-family="{FONT}" font-size="14.5" font-weight="700" fill="{acc}">{escape(line)}</text>')
         y0 = 83 + 17 * (len(number) - 1) + 17
     for i, line in enumerate(label):
-        o.append(f'<text x="12" y="{y0 + 13*i}" font-family="{FONT}" font-size="10" fill="{t["muted"]}">{escape(line)}</text>')
+        o.append(f'<text x="12" y="{y0 + 13*i}" font-family="{FONT}" font-size="{10 if len(line) <= 25 else 9.3}" fill="{t["muted"]}">{escape(line)}</text>')
     if stars:
         o.append(f'<g transform="translate({W-12-len(stars)*5.6-13:.1f},130) scale(0.62)" fill="{t["muted"]}"><path d="{STAR}"/></g>')
         o.append(f'<text x="{W-12}" y="139" text-anchor="end" font-family="{FONT}" font-size="9.5" fill="{t["muted"]}">{stars}</text>')
