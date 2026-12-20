@@ -7,8 +7,8 @@
 <p><samp><b>Efficient Generation</b></samp></p>
 
 <p>
-<a href="https://github.com/hao-ai-lab/JetSpec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jetspec-dark.svg"><img src="assets/cards/jetspec-light.svg" width="19%" alt="JetSpec project card"></picture></a>
 <a href="https://github.com/hao-ai-lab/JetSpec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jetspec-plus-plus-dark.svg"><img src="assets/cards/jetspec-plus-plus-light.svg" width="19%" alt="JetSpec++ project card"></picture></a>
+<a href="https://github.com/hao-ai-lab/JetSpec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jetspec-dark.svg"><img src="assets/cards/jetspec-light.svg" width="19%" alt="JetSpec project card"></picture></a>
 <a href="https://github.com/hao-ai-lab/JacobiForcing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jacobi-forcing-dark.svg"><img src="assets/cards/jacobi-forcing-light.svg" width="19%" alt="Jacobi Forcing project card"></picture></a>
 <a href="https://github.com/hao-ai-lab/Consistency_LLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cllms-dark.svg"><img src="assets/cards/cllms-light.svg" width="19%" alt="CLLMs project card"></picture></a>
 <a href="https://github.com/LiuXiaoxuanPKU/OSD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/osd-dark.svg"><img src="assets/cards/osd-light.svg" width="19%" alt="OSD project card"></picture></a>
