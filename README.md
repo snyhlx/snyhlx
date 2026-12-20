@@ -24,8 +24,10 @@
 <a href="https://arxiv.org/abs/2412.06394"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/game-arena-dark.svg"><img src="assets/cards/game-arena-light.svg" width="19%" alt="GameArena project card"></picture></a>
 </p>
 
-<p><samp><b>Research Lineage</b></samp></p>
-
+<details>
+<summary><samp><b>Research Lineage</b></samp></summary>
+<br>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lineage-dark.svg"><img src="assets/lineage-light.svg" width="100%" alt="Research lineage: OSD, CLLMs and Jacobi Forcing lead to JetSpec and JetSpec++; GameArena leads to LMGame-Bench and Stronger-MAS; VideoScience-Bench leads to WMEval. Projects are placed by first release date, 2023 to 2026."></picture></p>
+</details>
 
 <p><b><samp><a href="https://snyhlx.github.io">Homepage ↗</a> &nbsp; / &nbsp; <a href="https://scholar.google.com/citations?user=KufYmg8AAAAJ">Scholar ↗</a> &nbsp; / &nbsp; <a href="https://twitter.com/Lanxiang_Hu/">Twitter ↗</a> &nbsp; / &nbsp; <a href="mailto:hlxde2@gmail.com">Email ↗</a></samp></b></p>
