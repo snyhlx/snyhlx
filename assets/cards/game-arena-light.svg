@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168" height="152" viewBox="0 0 168 152" role="img" aria-label="GameArena: 2,000+ live game sessions with human players">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168" height="152" viewBox="0 0 168 152" role="img" aria-label="GameArena: Live games with humans fine-grained reasoning measured in the wild">
 <rect x="0.5" y="0.5" width="167" height="151" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
 <rect x="12" y="11" width="30" height="30" rx="7" fill="#fbefff"/>
 <text x="27" y="30" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#8250df">GA</text>
 <rect x="106.2" y="16" width="49.8" height="18" rx="9" fill="#fbefff"/>
 <text x="131.1" y="28.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#8250df">ICLR'25</text>
 <text x="12" y="61" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">GameArena</text>
-<text x="12" y="93" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#8250df">2,000+</text>
-<text x="12" y="111" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" fill="#59636e">live game sessions</text>
-<text x="12" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" fill="#59636e">with human players</text>
+<text x="12" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#8250df">Live games</text>
+<text x="12" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#8250df">with humans</text>
+<text x="12" y="117" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" fill="#59636e">fine-grained reasoning</text>
+<text x="12" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" fill="#59636e">measured in the wild</text>
 </svg>

@@ -15,9 +15,9 @@
 <text x="154" y="256" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">first released</text>
 <text x="154" y="44.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">speculative decoding</text>
 <text x="154" y="84.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">parallel decoding</text>
-<text x="154" y="134.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">game-based evaluation</text>
+<text x="154" y="134.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">interactive game eval</text>
 <text x="154" y="174.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">multi-agent RL</text>
-<text x="154" y="214.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">world models</text>
+<text x="154" y="214.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9198a1">multimodal eval</text>
 <line x1="14" y1="31" x2="14" y2="91" stroke="#4493f8" stroke-width="3" stroke-linecap="round"/>
 <line x1="14" y1="121" x2="14" y2="221" stroke="#ab7df8" stroke-width="3" stroke-linecap="round"/>
 <path d="M254.7 41.0 L732.4 41.0" fill="none" stroke="#4493f8" stroke-width="1.4" marker-end="url(#a-eff)"/>

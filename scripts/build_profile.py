@@ -24,18 +24,19 @@ THEMES = {
                  tint={"eff": "#121d2f", "agt": "#271052"}),
 }
 
-# key, name, group, venue, number, label lines, stars (shown when set), icon file or monogram
+# key, name, group, venue, highlight, detail lines, stars (shown when set), icon file or monogram.
+# highlight is a big number (str) or a short key-aspect phrase (list of lines).
 PROJECTS = [
-    ("jetspec", "JetSpec", "eff", "ICLR'27", "9.64×", ["speedup on MATH-500,", "lossless decoding"], "278", "jetspec.png"),
+    ("jetspec", "JetSpec", "eff", "ICLR'27", "9.56", ["tokens accepted per", "step on MATH-500"], "278", "jetspec.png"),
     ("jetspec-plus-plus", "JetSpec++", "eff", "ICLR'27", "1,361", ["tokens/s for a single", "request on GB200"], None, "jetspec-plus-plus.png"),
     ("jacobi-forcing", "Jacobi Forcing", "eff", "ICML'26", "4×", ["wall-clock speedup", "on coding and math"], "119", "jacobi-forcing.png"),
     ("cllms", "CLLMs", "eff", "ICML'24", "3.4×", ["faster generation", "(2.4× to 3.4×)"], "417", "cllms.png"),
     ("osd", "OSD", "eff", "ICML'24", "2.17×", ["latency reduction", "(1.42× to 2.17×)"], None, "OS"),
-    ("wmeval", "WMEval", "agt", "arXiv'26", "9", ["Unity-simulated scenes", "for world models"], None, "WM"),
-    ("videoscience-bench", "VideoScience-Bench", "agt", "ECCV'26", "200", ["prompts across 103", "science concepts"], None, "videoscience-bench.png"),
-    ("stronger-mas", "Stronger-MAS", "agt", "ICLR'26", "99.5%", ["planning accuracy,", "up from 14–47%"], "230", "SM"),
-    ("lmgame-bench", "LMGame-Bench", "agt", "ICLR'26", "13", ["leading models", "evaluated on 6 games"], "1.0k", "lmgame-bench.png"),
-    ("game-arena", "GameArena", "agt", "ICLR'25", "2,000+", ["live game sessions", "with human players"], None, "GA"),
+    ("wmeval", "WMEval", "agt", "arXiv'26", ["Grounded in", "simulation"], ["interactive world models", "scored against Unity"], None, "WM"),
+    ("videoscience-bench", "VideoScience-Bench", "agt", "ECCV'26", ["Video models", "as reasoners"], ["scientific understanding", "in physics and chemistry"], None, "videoscience-bench.png"),
+    ("stronger-mas", "Stronger-MAS", "agt", "ICLR'26", ["Multi-agent RL"], ["on-policy training for", "collaborative LLMs"], "230", "SM"),
+    ("lmgame-bench", "LMGame-Bench", "agt", "ICLR'26", ["Games as evals"], ["LLM agents tested on", "classic video games"], "1.0k", "lmgame-bench.png"),
+    ("game-arena", "GameArena", "agt", "ICLR'25", ["Live games", "with humans"], ["fine-grained reasoning", "measured in the wild"], None, "GA"),
 ]
 
 STAR = "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"
@@ -46,7 +47,7 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
     acc, tint = t["accent"][group], t["tint"][group]
     W, H = 168, 152
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(name)}: {escape(number)} {escape(" ".join(label))}">',
+         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(name)}: {escape(number if isinstance(number, str) else " ".join(number))} {escape(" ".join(label))}">',
          f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="{t["bg"]}" stroke="{t["border"]}"/>']
     if icon.endswith(".png"):
         b64 = base64.b64encode((ICONS / icon).read_bytes()).decode()
@@ -58,9 +59,15 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
     o.append(f'<rect x="{W-12-vw:.1f}" y="16" width="{vw:.1f}" height="18" rx="9" fill="{tint}"/>')
     o.append(f'<text x="{W-12-vw/2:.1f}" y="28.5" text-anchor="middle" font-family="{FONT}" font-size="9.5" font-weight="600" fill="{acc}">{escape(venue)}</text>')
     o.append(f'<text x="12" y="61" font-family="{FONT}" font-size="12.5" font-weight="700" fill="{t["fg"]}">{escape(name)}</text>')
-    o.append(f'<text x="12" y="93" font-family="{FONT}" font-size="26" font-weight="700" fill="{acc}">{escape(number)}</text>')
+    if isinstance(number, str):     # big number
+        o.append(f'<text x="12" y="93" font-family="{FONT}" font-size="26" font-weight="700" fill="{acc}">{escape(number)}</text>')
+        y0 = 111
+    else:                           # key-aspect phrase, one or two lines
+        for i, line in enumerate(number):
+            o.append(f'<text x="12" y="{83 + 17*i}" font-family="{FONT}" font-size="14.5" font-weight="700" fill="{acc}">{escape(line)}</text>')
+        y0 = 83 + 17 * (len(number) - 1) + 17
     for i, line in enumerate(label):
-        o.append(f'<text x="12" y="{111 + 13*i}" font-family="{FONT}" font-size="10" fill="{t["muted"]}">{escape(line)}</text>')
+        o.append(f'<text x="12" y="{y0 + 13*i}" font-family="{FONT}" font-size="10" fill="{t["muted"]}">{escape(line)}</text>')
     if stars:
         o.append(f'<g transform="translate({W-12-len(stars)*5.6-13:.1f},130) scale(0.62)" fill="{t["muted"]}"><path d="{STAR}"/></g>')
         o.append(f'<text x="{W-12}" y="139" text-anchor="end" font-family="{FONT}" font-size="9.5" fill="{t["muted"]}">{stars}</text>')
@@ -71,7 +78,7 @@ def card(theme, key, name, group, venue, number, label, stars, icon):
 # ---- lineage diagram -------------------------------------------------------
 # rows: (row label, group); nodes: (name, row index, first arXiv release as a decimal year)
 ROWS = [("speculative decoding", "eff"), ("parallel decoding", "eff"),
-        ("game-based evaluation", "agt"), ("multi-agent RL", "agt"), ("world models", "agt")]
+        ("interactive game eval", "agt"), ("multi-agent RL", "agt"), ("multimodal eval", "agt")]
 NODES = [
     ("OSD", 0, 2023.79), ("JetSpec", 0, 2026.46), ("JetSpec++", 0, 2026.79),
     ("CLLMs", 1, 2024.17), ("Jacobi Forcing", 1, 2025.96),
